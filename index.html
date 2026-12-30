@@ -1,38 +1,98 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Сигнализация — политика конфиденциальности</title>
+<title>PhoneGuard (Сигнализация) — Privacy Policy / Политика конфиденциальности</title>
 <style>
   body { font: 16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1b1f2a; }
   h1 { font-size: 26px; } h2 { font-size: 19px; margin-top: 32px; }
+  nav a { margin-right: 12px; } hr { margin: 48px 0; border: 0; border-top: 1px solid #dde; }
   .muted { color: #667; font-size: 14px; }
 </style>
 </head>
 <body>
-<h1>Политика конфиденциальности приложения «Сигнализация»</h1>
-<p class="muted">Действует с 13 декабря 2026 г. · Разработчик: Derdela · Связь: <a href="mailto:kongonamongo@gmail.com">kongonamongo@gmail.com</a></p>
+<nav><a href="#en">English</a><a href="#ru">Русский</a></nav>
+
+<section id="en" lang="en">
+<h1>PhoneGuard Privacy Policy</h1>
+<p class="muted">Effective December 25, 2026 · Developer: Derdela · Contact: <a href="mailto:kongonamongo@gmail.com">kongonamongo@gmail.com</a><br>
+The app is called “PhoneGuard” in English and “Сигнализация” in Russian. This policy covers the Android and iPhone versions.</p>
+
+<h2>Summary</h2>
+<p>PhoneGuard does not collect any personal data for the developer and has no server of its own. There are no accounts, ads or analytics. The app connects to the internet to buy Pro through Google Play or the App Store and, only if you turn on optional alerts or start an SOS, to send them to the webhooks, Telegram bot or contacts you configured yourself. Everything the app creates — settings, the alarm log, photos and video — stays on your device unless you share it, enable alerts or start an SOS.</p>
+
+<h2>What the app uses on the device</h2>
+<ul>
+<li><b>Motion sensors</b> (accelerometer) — to notice that the phone was picked up. Readings are processed in real time and are not saved.</li>
+<li><b>Proximity or light sensor</b> — in “In a pocket or bag” mode, to notice that the phone was taken out. Readings are not saved.</li>
+<li><b>Biometrics</b> (fingerprint, face unlock, Face ID, Touch ID) — so the owner can disarm. The operating system performs the check; the app only receives “success / failure” and has no access to biometric data.</li>
+<li><b>Your own PIN</b> (optional) — stored only on the device as a salted hash (SHA-256), never in plain text. On iPhone it is kept in the Keychain.</li>
+<li><b>Microphone</b> — if you turn on “Find phone by clapping”, the sound is analyzed on the device in real time to detect claps or a whistle; that audio is <b>never recorded, saved or sent</b>. On Android (Pro), if you turn on video evidence and allow the microphone, the microphone also records sound together with the 8-second video clip made on an alarm. The sound is stored only inside the app on the device together with the video and leaves it only if you tap “Share”; without microphone permission the clip is recorded silent. The microphone is also used for SOS sound, see “SOS” below; it is off by default. While the microphone is in use, the system indicator shows it, and on Android a notification does too; you can turn it off at any time. For “Find phone by clapping” the app also keeps how long it was on and how much the battery dropped; these figures stay on the device.</li>
+<li><b>SOS</b> (off by default) — if you set up SOS, you enter your name and, if you wish, your phone number, home address and a note (for example, about your health), and choose the contacts: Telegram chats and/or https addresses. When you start an SOS and do not cancel it during the countdown, the app sends these details to the contacts you turned on, and, if you allowed location, your location about once a minute. If you separately turn on SOS sound and allow the microphone, the app also records the sound around the phone in 15-second parts and sends them to the contacts for whom you turned sound on. An SOS lasts until you stop it, 30 minutes at most. A recording is kept in the app’s private storage only until it is delivered, then deleted; undelivered parts are deleted no later than the start of the next SOS. Your details and contacts are stored on the device. The developer receives nothing. SOS does not contact the police or emergency services. Recording other people may be restricted by law where you are.</li>
+<li><b>Camera</b> (Pro, Android only, off by default) — if you turn on photos, the app takes a picture with the front and/or back camera when the armed phone is picked up, and, if enabled, after a wrong screen lock code or a wrong fingerprint on the alarm screen. If you also turn on video evidence, the front camera records an 8-second clip on an alarm (with sound only if the microphone is allowed). Photos and video are stored only in the app’s private storage on the device. They leave the device only if you tap “Share” and choose where to send them. You can delete them in the app (“Delete all photos”); they are also deleted when the app is removed.</li>
+<li><b>Device administrator</b> (Android only, off by default) — needed only for features you turn on separately: “Photo on wrong lock screen code” (Pro), “Lock the screen when snatched” (Pro) and “Protect the app from being turned off”. The app requests two permissions: “monitor screen unlock attempts”, to learn that a wrong code was entered, and “lock the screen”, to lock the phone at once if it is snatched from your hand or if someone tries to turn the administrator off while the phone is guarded. While the administrator is on, Android does not let anyone stop or uninstall the app. Each permission is used only for the features you turned on. The app cannot change your password or erase data. Once you disarm the app, you can turn the administrator off in the app or in system settings and uninstall the app at any time.</li>
+<li><b>Sound and vibration</b> — for the siren and the “find phone” signal. On Android the app may temporarily override Do Not Disturb and raise the alarm volume if you allowed it; previous settings are restored after disarming.</li>
+<li><b>Flashlight</b> (Pro) — flashes during an alarm.</li>
+<li><b>Charging and headphones state</b> (Pro) — to sound the alarm if the cable or headphones are disconnected while the phone is armed, to notify you when the battery is charged (80, 90 or 100%) and to alert you once when the battery drops to 15% or lower while armed.</li>
+<li><b>Wi-Fi and network state</b> (Pro, off by default) — if you turn on the Wi-Fi alarm, the app remembers whether the phone was connected to Wi-Fi when the guard was armed and sounds an alarm if that connection disappears. It only sees whether a Wi-Fi connection exists; it does not read the contents of your traffic and does not collect data about other networks.</li>
+<li><b>SIM and power state</b> (Pro, Android only) — if you turn on the SIM-removal alarm, the app checks whether the SIM was removed and whether the phone is being turned off or has been turned on (system permission READ_PHONE_STATE and boot notification). It uses only those facts; it does not read contacts, calls, messages, phone numbers or IMEI and does not make calls.</li>
+<li><b>Network alerts, Telegram commands and location</b> (Pro, off by default) — if you turn on alerts and enter your own webhook URL and/or Telegram bot token and chat ID, the app sends the alarm text and, if you allow location and turn it on, its coordinates to that address. While the guard is armed and Telegram alerts are on, the app checks your own Telegram bot through the official Telegram Bot API from the device every 8 seconds for commands from the specified chat only (/find, /siren, /stop, /location, /help) and replies there. If you turn on the trusted place (Pro), the app periodically checks your location on the device to know whether the phone is near the saved place (150 m); on iPhone this works with background location while the feature is on. The developer receives nothing and has no server; the address, token, chat ID and saved place are stored only on the device. Without a configured address and enabled alerts the app sends nothing over the internet except store purchase requests.</li>
+<li><b>Notifications</b> — to show that the alarm is armed and to display the alarm screen over the lock screen.</li>
+<li><b>Alarm log and settings</b> — the date, reason and duration of alarms, and your settings, are stored only on the device and deleted with the app. You can clear the log in the app.</li>
+</ul>
+
+<h2>Buying Pro</h2>
+<p>Pro is bought through Google Play Billing or the App Store. Google or Apple process payment and payment details under their own privacy policies. The app receives only a confirmation that Pro was purchased and keeps this flag on the device.</p>
+
+<h2>Sharing with third parties</h2>
+<p>The app does not share data with third parties on its own. Photos and video are sent somewhere only by you, using the system “Share” menu. Alerts, bot replies and location are sent only to the webhook or Telegram bot you configured and enabled yourself. SOS details, location and sound are sent only to the contacts you chose. The developer has no access to any of this.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and does not collect any data, including data from children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will appear on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Privacy questions: <a href="mailto:kongonamongo@gmail.com">kongonamongo@gmail.com</a>.</p>
+</section>
+
+<hr>
+
+<section id="ru" lang="ru">
+<h1>Политика конфиденциальности приложения «Сигнализация» (PhoneGuard)</h1>
+<p class="muted">Действует с 25 декабря 2026 г. · Разработчик: Derdela · Связь: <a href="mailto:kongonamongo@gmail.com">kongonamongo@gmail.com</a><br>
+Политика относится к версиям для Android и iPhone.</p>
 
 <h2>Коротко</h2>
-<p>«Сигнализация» не собирает, не хранит на серверах и не передаёт никаких данных. В приложении нет аккаунтов, рекламы и аналитики. В интернет приложение обращается только для покупки Pro — через Google Play или App Store.</p>
+<p>«Сигнализация» не собирает персональные данные для разработчика и не имеет собственного сервера. В приложении нет аккаунтов, рекламы и аналитики. В интернет приложение обращается для покупки Pro через Google Play или App Store и — только если вы включили опциональные оповещения — чтобы отправить их на указанный вами вебхук или Telegram-бот; а если вы запустили SOS — чтобы отправить его выбранным вами контактам. Всё, что создаёт приложение (настройки, журнал тревог, фото и видео), остаётся на устройстве, пока вы сами не поделитесь этим, не включите оповещения или не запустите SOS.</p>
 
 <h2>Что приложение использует на устройстве</h2>
 <ul>
-  <li><b>Датчики движения</b> (акселерометр) — чтобы заметить, что телефон подняли. Показания обрабатываются в реальном времени и нигде не сохраняются.</li>
-  <li><b>Биометрия</b> (Face ID, Touch ID, отпечаток пальца) — чтобы владелец мог снять охрану. Проверку выполняет операционная система; приложение получает только ответ «успешно / не успешно» и не имеет доступа к биометрическим данным.</li>
-  <li><b>Звук и вибрация</b> — для сирены. На Android приложение может временно выключить режим «Не беспокоить» и поднять громкость будильника, если вы дали на это разрешение; после снятия охраны прежние настройки восстанавливаются.</li>
-  <li><b>Фонарик</b> (Pro) — мигает во время тревоги. Камера при этом не включается и ничего не снимает.</li>
-  <li><b>Состояние зарядки</b> (Pro) — чтобы поднять тревогу, если кабель выдернули, пока телефон под охраной.</li>
-  <li><b>Уведомления</b> — чтобы показать, что охрана включена, и вывести экран тревоги поверх экрана блокировки.</li>
-  <li><b>Настройки приложения</b> (чувствительность, время на подтверждение, задержка, строгий режим) хранятся только на устройстве и удаляются вместе с приложением.</li>
+<li><b>Датчики движения</b> (акселерометр) — чтобы заметить, что телефон подняли. Показания обрабатываются в реальном времени и не сохраняются.</li>
+<li><b>Датчик приближения или освещённости</b> — в режиме «В кармане / сумке», чтобы заметить, что телефон достали. Показания не сохраняются.</li>
+<li><b>Биометрия</b> (отпечаток пальца, распознавание лица, Face ID, Touch ID) — чтобы владелец мог снять охрану. Проверку выполняет операционная система; приложение получает только ответ «успешно / не успешно» и не имеет доступа к биометрическим данным.</li>
+<li><b>Свой PIN-код</b> (по желанию) — хранится только на устройстве в виде хэша с солью (SHA-256), никогда открытым текстом. На iPhone — в Связке ключей.</li>
+<li><b>Микрофон</b> — если вы включили «Найти телефон хлопком», звук анализируется на устройстве в реальном времени, чтобы распознать хлопки или свист; этот звук <b>никогда не записывается, не сохраняется и не передаётся</b>. На Android (Pro), если вы включили видео-улику и разрешили микрофон, он дополнительно записывает звук вместе с 8-секундным роликом при тревоге. Звук хранится только внутри приложения на устройстве вместе с видео и покидает его, только если вы нажмёте «Поделиться»; без разрешения микрофона ролик пишется без звука. Ещё микрофон нужен для звука SOS, см. пункт «SOS» ниже; по умолчанию он выключен. Пока микрофон включён, это показывает системный значок, а на Android ещё и уведомление; выключить его можно в любой момент. Для «Найти телефон хлопком» приложение также хранит, сколько времени поиск был включён и на сколько снизился заряд; эти цифры остаются на устройстве.</li>
+<li><b>SOS</b> (по умолчанию выключено) — если вы настроили SOS, вы указываете имя и, по желанию, телефон, домашний адрес и заметку (например, о здоровье) и выбираете контакты: чаты Telegram и/или https-адреса. Когда вы запускаете SOS и не отменяете его во время отсчёта, приложение отправляет эти данные включённым контактам, а если вы разрешили геолокацию — ещё и ваше место примерно раз в минуту. Если вы отдельно включили звук SOS и разрешили микрофон, приложение также записывает звук вокруг телефона частями по 15 секунд и отправляет их контактам, для которых вы включили звук. SOS длится, пока вы его не остановите, но не дольше 30 минут. Запись хранится в закрытой папке приложения только до доставки, затем удаляется; недоставленные части удаляются не позже начала следующего SOS. Ваши данные и контакты хранятся на устройстве. Разработчик ничего не получает. SOS не связывается с полицией и экстренными службами. Запись других людей может быть ограничена законом вашей страны.</li>
+<li><b>Камера</b> (Pro, только Android, по умолчанию выключено) — если вы включили фото, приложение снимает фронтальной и/или основной камерой, когда телефон под охраной подняли, а если включено — и после неверного кода блокировки экрана или неверного отпечатка на экране тревоги. Если вы включили ещё и видео-улику, фронтальная камера при тревоге записывает 8-секундный ролик (со звуком — только если разрешён микрофон). Фото и видео хранятся только в закрытой папке приложения на устройстве. Они покидают устройство, только если вы нажмёте «Поделиться» и сами выберете, куда отправить. Удалить их можно в приложении («Удалить все фото»); при удалении приложения они удаляются тоже.</li>
+<li><b>Администратор устройства</b> (только Android, по умолчанию выключено) — нужен только для функций, которые вы включаете по отдельности: «Фото при неверном вводе кода блокировки» (Pro), «Блокировать экран при рывке» (Pro) и «Защита от отключения приложения». Приложение запрашивает два права: «следить за попытками разблокировки», чтобы узнать о вводе неверного кода, и «блокировать экран», чтобы сразу заблокировать телефон, если его выхватили из рук или если под охраной пытаются выключить администратора. Пока администратор включён, Android не даёт остановить или удалить приложение. Каждое право используется только для включённых вами функций. Приложение не может сменить пароль или стереть данные. Сняв охрану, вы в любой момент можете отключить администратора в приложении или в настройках системы и удалить приложение.</li>
+<li><b>Звук и вибрация</b> — для сирены и сигнала поиска телефона. На Android приложение может временно выключить режим «Не беспокоить» и поднять громкость будильника, если вы дали на это разрешение; после снятия охраны прежние настройки восстанавливаются.</li>
+<li><b>Фонарик</b> (Pro) — мигает во время тревоги.</li>
+<li><b>Состояние зарядки и наушников</b> (Pro) — чтобы поднять тревогу, если кабель или наушники отключили, пока телефон под охраной, сообщить, когда батарея зарядилась (80, 90 или 100%), и один раз предупредить, если заряд под охраной упал до 15% или ниже.</li>
+<li><b>Состояние Wi-Fi и сети</b> (Pro, по умолчанию выключено) — если вы включили Wi-Fi-тревогу, приложение запоминает, был ли телефон подключён к Wi-Fi при постановке под охрану, и поднимает тревогу, если эта связь пропала. Оно видит только наличие подключения к Wi-Fi; содержимое трафика не читается, данные о других сетях не собираются.</li>
+<li><b>Состояние SIM и питания</b> (Pro, только Android) — если вы включили тревогу при извлечении SIM, приложение проверяет факт извлечения SIM, выключения и последующего включения телефона (системное разрешение READ_PHONE_STATE и уведомление о загрузке). Используются только эти факты; контакты, звонки, сообщения, номера и IMEI не читаются, звонки не совершаются.</li>
+<li><b>Сетевые оповещения, команды в Telegram и геолокация</b> (Pro, по умолчанию выключено) — если вы включили оповещения и указали свой адрес вебхука и/или токен и ID чата Telegram-бота, приложение отправляет текст тревоги и, если вы разрешили геолокацию и включили её, координаты на этот адрес. Пока охрана включена и оповещения в Telegram активны, приложение с устройства через официальный Telegram Bot API каждые 8 секунд проверяет вашего Telegram-бота на команды только из указанного чата (/find, /siren, /stop, /location, /help) и отвечает туда же. Если вы включили доверенное место (Pro), приложение периодически проверяет геолокацию на устройстве, чтобы знать, рядом ли телефон с сохранённым местом (150 м); на iPhone это работает через фоновую геолокацию, пока функция включена. Разработчик ничего не получает и своего сервера не имеет; адрес, токен, ID чата и сохранённое место хранятся только на устройстве. Без указанного адреса и включённых оповещений приложение не отправляет в интернет ничего, кроме запросов покупки в магазине.</li>
+<li><b>Уведомления</b> — чтобы показать, что охрана включена, и вывести экран тревоги поверх экрана блокировки.</li>
+<li><b>Журнал тревог и настройки</b> — дата, причина и длительность тревог, а также настройки хранятся только на устройстве и удаляются вместе с приложением. Журнал можно очистить в приложении.</li>
 </ul>
 
 <h2>Покупка Pro</h2>
 <p>Pro покупается через встроенную систему оплаты Google Play или App Store. Оплату и платёжные данные обрабатывают Google или Apple по своим правилам конфиденциальности. Приложение получает от магазина только подтверждение, что Pro куплен, и хранит этот признак на устройстве.</p>
 
 <h2>Передача третьим лицам</h2>
-<p>Приложение ничего не передаёт третьим лицам, потому что ничего не собирает.</p>
+<p>Приложение не передаёт данные третьим лицам само. Фото и видео отправляете только вы сами — через системное меню «Поделиться». Оповещения, ответы бота и геолокация уходят только на тот вебхук или Telegram-бот, которые вы сами указали и включили. Данные, место и звук SOS уходят только выбранным вами контактам. У разработчика ко всему этому доступа нет.</p>
 
 <h2>Дети</h2>
 <p>Приложение не предназначено специально для детей и не собирает никаких данных, в том числе данных детей.</p>
@@ -42,5 +102,6 @@
 
 <h2>Контакты</h2>
 <p>Вопросы о конфиденциальности: <a href="mailto:kongonamongo@gmail.com">kongonamongo@gmail.com</a>.</p>
+</section>
 </body>
 </html>
